@@ -29,7 +29,7 @@ Reuses LLM answers for similar questions with Redis vector search. Cache hits av
 `Python` `FastAPI` `Redis` `Sentence Transformers` `Docker` `Pytest`
 
 ### [TradeGuard AI](https://github.com/sufipvt/TradeGuard-AI)
-Validates trade CSVs, rejects bad or duplicate rows with a reason, and flags risk with four explainable rules. An LLM only rewords the alerts.<br>
+Validates trade CSVs, rejects bad or duplicate rows with a reason, and flags risk with four explainable rules. An LLM only rewords the alerts. **[Live demo](https://tradeguard-ai-qv7o.onrender.com)** (synthetic data; may take about a minute to wake up)<br>
 `Python` `FastAPI` `Pydantic` `Pandas` `SQLAlchemy` `Docker`
 
 <a href="https://github.com/sufipvt/TradeGuard-AI"><img src="images/tradeguard.png" alt="TradeGuard AI dashboard on synthetic data" width="640"></a>
