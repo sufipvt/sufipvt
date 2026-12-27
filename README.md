@@ -4,7 +4,7 @@
 
 I'm a final-year B.Tech CSE (AI & ML) student at GD Goenka University. I build LLM applications and the Python services behind them, and I'm looking for entry-level **AI Engineer** and **Generative AI Engineer** roles.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/sufiyanrizvi-509186371) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sufipvt@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/sufiyanrizvi/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sufipvt@gmail.com)
 
 ## Internship: AI Developer Intern at Click72 (September 2026 – Present)
 
